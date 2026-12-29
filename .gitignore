@@ -1,0 +1,56 @@
+# Local environments and build outputs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+*.spec
+/build/
+/dist/
+.release*/
+.xhs-tools/
+.xhs-build/
+engine/
+*.gguf
+*.dll
+*.exe
+*.pyd
+*.zip
+*.nupkg
+*.log
+# Local secrets, browser profiles and exported text
+.env*
+*.key
+*.pem
+*.db
+*.sqlite*
+cookies*
+WebProfile/
+工作区/
+缓存/
+小红书逐字稿/
+逐字稿/
+*.txt
+!requirements*.txt
+!notices/**/*.txt
+!xhs_app/notices/**/*.txt
+# Private media
+*.wav
+*.pcm
+*.mp3
+*.mp4
+*.flac
+*.m4a
+*.mov
+*.mkv
+*.aac
+*.webm
+*.wma
+*.wmv
+# Editor and system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

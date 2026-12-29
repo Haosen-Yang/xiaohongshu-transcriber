@@ -1,0 +1,25 @@
+﻿小红书转文字 · 第三方软件与模型
+
+各子目录保留许可证和版权声明。来源网址见 source-urls.txt。清单也收录了构建工具、可选插件及其上游依赖，实际启用的组件取决于功能和系统。具体条款以随附的许可证原文为准。
+
+Qwen
+千问 Qwen3-ASR-0.6B 语音识别模型使用 Apache License 2.0。此处使用 handy-computer 转换的 Q4_K_M 量化文件。原模型和转换说明见 NOTICE.txt。
+
+Speech
+transcribe-cpp 及 transcribe-cpp-native 0.4.1 提供本地推理引擎。随附它们及 ggml、miniz、Silero VAD 的 MIT 许可声明。
+
+Audio
+PyAudioWPatch 0.2.12.9 采用 Apache License 2.0。随附上游 PyAudio 0.2.12 和 PortAudio v19 的许可声明。解码功能调用 Windows 自带的 Media Foundation。
+
+Qt
+本软件以动态库方式使用 Qt、PySide6 Essentials 和 Shiboken6 6.12.1，适用 GNU Lesser General Public License 第 3 版（LGPLv3）。本目录提供 LGPLv3 及其包含的 GPLv3 正文。Qt 相关库的第三方声明见 third-party.txt。
+您可以按 LGPLv3 的规定修改和替换这些库，并为调试这些修改进行逆向工程。替换前请关闭程序，保留备份，并使用与当前接口及架构兼容的版本。对应版本的上游源码下载地址见 source-urls.txt。
+
+HTTP
+Requests 2.34.2 使用 Apache License 2.0，随附其 NOTICE。另附 urllib3、charset-normalizer、idna 和 certifi 证书包的许可声明，以及 Mozilla Public License 2.0 原文。
+
+Python
+CPython 3.12.13 及有关运行库。随附 Python 软件基金会许可证和上游依赖声明。
+
+Build
+PyInstaller 6.22.3 及其构建依赖、NSIS 3.13 安装程序工具。PyInstaller 引导程序的特殊分发例外条款见 PyInstaller-COPYING.txt。

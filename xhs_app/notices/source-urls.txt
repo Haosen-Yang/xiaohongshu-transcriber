@@ -1,0 +1,39 @@
+Qt/GPL-3.0-only.txt    https://raw.githubusercontent.com/qt/qtbase/v6.12.1/LICENSES/GPL-3.0-only.txt
+Qt/LGPL-3.0-only.txt    https://raw.githubusercontent.com/qt/qtbase/v6.12.1/LICENSES/LGPL-3.0-only.txt
+Audio/PortAudio.txt    https://raw.githubusercontent.com/PortAudio/portaudio/8b6d16f26ad660e68a97743842ac29b939f3c0c1/LICENSE.txt
+HTTP/MPL-2.0.txt    https://www.mozilla.org/media/MPL/2.0/index.815ca599c9df.txt
+Python/OpenSSL.txt    https://raw.githubusercontent.com/openssl/openssl/openssl-3.5.5/LICENSE.txt
+Python/libffi.txt    https://raw.githubusercontent.com/libffi/libffi/v3.4.6/LICENSE
+Python/zlib.txt    https://raw.githubusercontent.com/madler/zlib/v1.3.1/LICENSE
+Python/libexpat.txt    https://raw.githubusercontent.com/libexpat/libexpat/master/expat/COPYING
+Audio/Apache-2.0.txt    https://www.apache.org/licenses/LICENSE-2.0.txt
+Audio/PyAudio.txt    https://files.pythonhosted.org/packages/3e/2f/67dc1505002ed6a4ef3f5941d6f07209d4c013a0271dd8d18314f54f6bf0/PyAudio-0.2.12.tar.gz
+
+Python wheels and source distributions
+requests    https://pypi.org/project/requests/2.34.2/
+certifi    https://pypi.org/project/certifi/2026.11.20/
+idna    https://pypi.org/project/idna/3.22/
+urllib3    https://pypi.org/project/urllib3/2.8.0/
+charset-normalizer    https://pypi.org/project/charset-normalizer/3.5.3/
+packaging    https://pypi.org/project/packaging/26.4/
+pywin32    https://pypi.org/project/pywin32/312/
+altgraph    https://pypi.org/project/altgraph/0.17.5/
+pefile    https://pypi.org/project/pefile/2024.8.26/
+pyinstaller    https://pypi.org/project/pyinstaller/6.22.3/
+pyinstaller-hooks-contrib    https://pypi.org/project/pyinstaller-hooks-contrib/2026.11/
+PySide6_Essentials    https://pypi.org/project/PySide6_Essentials/6.12.1/
+shiboken6    https://pypi.org/project/shiboken6/6.12.1/
+transcribe-cpp    https://pypi.org/project/transcribe-cpp/0.4.1/
+transcribe-cpp-native    https://pypi.org/project/transcribe-cpp-native/0.4.1/
+PyAudioWPatch    https://pypi.org/project/PyAudioWPatch/0.2.12.9/
+CPython    https://www.python.org/ftp/python/3.12.13/Python-3.12.13.tar.xz
+NSIS    https://sourceforge.net/projects/nsis/files/NSIS%203/3.13/nsis-3.13.zip/
+PySide6/Shiboken    https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.1-src/pyside-setup-everywhere-src-6.12.1.tar.xz
+qtbase    https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtbase-everywhere-src-6.12.1.tar.xz
+qtsvg    https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtsvg-everywhere-src-6.12.1.tar.xz
+qtimageformats    https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtimageformats-everywhere-src-6.12.1.tar.xz
+transcribe.cpp    https://github.com/handy-computer/transcribe.cpp/tree/v0.4.1
+Qwen3-ASR-0.6B-Q4_K_M.gguf    https://huggingface.co/handy-computer/Qwen3-ASR-0.6B-GGUF/tree/7e7c69a577fa2725dfedbe34b5e999336e30a19b
+Qwen3-ASR-0.6B    https://huggingface.co/Qwen/Qwen3-ASR-0.6B/tree/5eb1441
+
+Microsoft.Web.WebView2    https://www.nuget.org/packages/Microsoft.Web.WebView2/1.0.4402.50

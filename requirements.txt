@@ -1,0 +1,6 @@
+PySide6-Essentials==6.12.1
+pywin32==312
+requests==2.34.2
+transcribe-cpp==0.4.1
+transcribe-cpp-native==0.4.1
+PyAudioWPatch==0.2.12.9
